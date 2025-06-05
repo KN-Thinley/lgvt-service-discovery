@@ -1,4 +1,4 @@
-🌐 service-discovery
+## 🌐 service-discovery
 
 This microservice serves as the Eureka discovery server, enabling service registration.
 
